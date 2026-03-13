@@ -1,0 +1,14 @@
+What is your return policy?
+You can return items within 30 days of purchase. Items must be unused and in original packaging.
+
+Do you offer international shipping?
+Yes, we ship worldwide. Shipping charges may vary based on destination.
+
+How can I track my order?
+Use your order ID on our tracking page at www.example.com/track.
+
+What payment methods do you accept?
+We accept credit cards, debit cards, UPI, and PayPal.
+
+Can I cancel an order?
+Yes, orders can be cancelled within 24 hours of placement. After that, the order will be processed.

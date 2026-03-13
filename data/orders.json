@@ -1,0 +1,7 @@
+{
+  "1001": {"status": "Shipped", "item": "iPhone 15"},
+  "1002": {"status": "Processing", "item": "Samsung TV"},
+  "1003": {"status": "Delivered", "item": "MacBook Air"},
+  "1004": {"status": "Cancelled", "item": "Sony Headphones"},
+  "1005": {"status": "Delivered", "item": "Apple Watch Series 9"}
+}
